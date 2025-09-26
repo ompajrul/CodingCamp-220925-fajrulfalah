@@ -1,0 +1,43 @@
+body{
+    height: 100%;
+}
+#logo{
+ color: #081E6C;
+
+}
+#navibar{
+    background: linear-gradient(to bottom, #00b3ff, #fdfdfd);
+    height: auto;
+}
+footer{
+    background: linear-gradient(to top, #00b3ff, #fdfdfd);
+    height: auto;
+    margin-bottom: auto;
+}
+#porto{
+    width:80px
+}
+#welkom{
+    
+    color: #081E6C;
+   height: 50vmin;
+}
+#foto1{
+    min-height: 100lvh;
+}
+
+#profil.p{
+    font-size: larger;
+}
+#navibar a{
+    font-size: 2rem;
+}
+#navibar h1{
+    font-size: 3rem;
+}
+#welkom h1{
+    font-size: 3rem;
+}
+#welkom h2{
+    font-size: 3rem;
+}
