@@ -20,7 +20,7 @@
     </header>  
     <main>
         <section id="welkom" class=" card border-0 text-center p-1">
-            <h1 class=""><B>HALO</B> </h1>
+            <b><h1 class="fw-bold" id="welcome-text"></h1></b>
             <h2>selamat datang di wesite Sai.Kyou_</h2>
         </section>
         <section class="p-3 align-center" >
@@ -32,7 +32,7 @@
                     <div class="col-md-8">
                     <div class="card-body" id="profil">
                         <h1 class="card-title">Fajrul Falah A.K.A. Om Pajrul </h1>
-                        <p class="card-text">perkenalkan saya Fajrul. biasa dipanggil Pajrul. saya adalah pendiri dari Sai.Kyou_. sebuah jasa komisi gambar digital, desain grafis, .</p>
+                        <p class="card-text">perkenalkan saya Fajrul. biasa dipanggil Pajrul. saya adalah pendiri dari Sai.Kyou_. sebuah jasa komisi gambar digital, desain grafis.  .</p>
                         <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
                     </div>
                     </div>
@@ -57,47 +57,53 @@
             <h1>Hubungi Kami</h1>
             <div class="row">
                 <div class="col">
-                    <form>
+                    <form id="myForm">
                         <div class="mb-3">
                             <label for="exampleInputEmail1" class="form-label">Nama</label>
-                            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                            <input type="text" class="form-control" id="input_nama" aria-describedby="emailHelp">
+                            <p  class="text-danger" id="warm1"></p>
+
                         </div>
                         <div class="mb-3">
                             <label for="exampleInputEmail1" class="form-label">tanggal lahir</label>
-                            <input type="date" class="form-control" id="exampleInputPassword1">
+                            <input type="date" class="form-control" id="input_ttl">
+                             <p  class="text-danger" id="warm2"></p>
                         </div>
                         <label for="exampleInputPassword1" class="form-label">jenis kelamin</label> 
-                        <div class="form-check">
-                        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
-                        <label class="form-check-label" for="radioDefault1">
-                            laki laki
-                        </label>
-                        </div>
-                        <div class="form-check">
-                        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" >
-                        <label class="form-check-label" for="radioDefault2">
-                            perempuan
-                        </label>
-                        </div>
+                        <label>Jenis kelamin:</label><br>
+                        <input type="radio" name="seg" id="seg" value="Laki-laki"> Laki-laki
+                        <input type="radio" name="seg" id="seg" value="Perempuan"> Perempuan<br><br>
                         <div class="mb-3">
                             <label for="exampleInputPassword1" class="form-label">pesan</label>
-                            <input type="textarea" class="form-control" id="exampleInputPassword1">
+                            <input type="textarea" class="form-control" id="isipesan">
+                             <p  class="text-danger" id="warm4"></p>
                         </div>
                         
                     
                         <button type="submit" class="btn btn-primary">Submit</button>
+                        <button class="btn btn-danger" type="reset">Reset</button>
                     </form>
                 </div>
                 <div class="col card shadow">
                     <h5>info masuk:</h5>
                     <ul>
                         <li>
-                            waktu hari ini  :
+                            waktu hari ini  :<br>
+                            <a id="hari_ini"></a>
+                            
                         </li>
-                        <li>  nama            :</li>
-                        <li> tanggal lahir   :</li>
-                        <li>jenis kelamin   :</li>
-                        <li>pesan           :</li>
+                        <li>  nama            :
+                             <a id="nama2"></a>
+                        </li>
+                        <li> tanggal lahir   :
+                             <a id="ttl"></a>
+                        </li>
+                        <li>jenis kelamin   :
+                             <a id="segg"></a>
+                        </li>
+                        <li>pesan           :
+                             <a id="pesan"></a>
+                        </li>
                     </ul>
                     
                   
@@ -113,5 +119,6 @@
     <footer class="footer p-3">
         created by <h1 id="logo" class=""><b>Sai.</b>Kyou_</h1>
     </footer>
+    <script src="cs/script.js"></script>
 </body>
 </html>
