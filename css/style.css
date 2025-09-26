@@ -15,7 +15,10 @@ footer{
     margin-bottom: auto;
 }
 #porto{
-    width:80px
+    width:80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 kolom */
+    gap: 20px; /* jarak antar item */
 }
 #welkom{
     
@@ -27,17 +30,17 @@ footer{
 }
 
 #profil.p{
-    font-size: larger;
+    font-size: clamp(2rem,5vw,larger);
 }
 #navibar a{
-    font-size: 2rem;
+    font-size:clamp(10px, 5vw, 2rem) ;
 }
 #navibar h1{
-    font-size: 3rem;
+    font-size:clamp(2rem,5vw,3rem) ;
 }
 #welkom h1{
-    font-size: 3rem;
+    font-size:clamp(2rem,5vw,3rem);
 }
 #welkom h2{
-    font-size: 3rem;
+    font-size: clamp(2rem,5vw,3rem);
 }
